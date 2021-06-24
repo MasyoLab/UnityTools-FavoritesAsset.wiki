@@ -1,1 +1,1 @@
-Cette fonction vous permet de mettre en signet (enregistrer dans les favoris) une ressource.
+This function allows you to bookmark (register as a favorite) resources.
