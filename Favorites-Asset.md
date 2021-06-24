@@ -1,0 +1,1 @@
+Cette fonction vous permet de mettre en signet (enregistrer dans les favoris) une ressource.
